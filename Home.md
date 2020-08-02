@@ -11,3 +11,4 @@ data: { message: 'Insufficient funds' }
 Get limits from:
 - `await this.apiClient.get<Currency[]>(resource)`
 - https://docs.pro.coinbase.com/#the-status-channel
+- `getProducts`
