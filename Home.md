@@ -7,3 +7,7 @@ data: { message: 'Insufficient funds' }
 ```
 
 - Error Handling: https://github.com/coinbase/coinbase-pro-trading-toolkit/blob/e95c76eb43bda1fd86379612644a79b02948c17a/src/core/Trader.ts#L122-L126
+
+Get limits from:
+- `await this.apiClient.get<Currency[]>(resource)`
+- https://docs.pro.coinbase.com/#the-status-channel
